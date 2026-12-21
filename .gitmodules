@@ -22,6 +22,7 @@
 [submodule "VMLMB"]
 	path = VMLMB
 	url = git@github.com:/emmt/VMLMB.git
+	branch = main
 [submodule "yor-vops"]
 	path = yor-vops
 	url = git@github.com:/emmt/yor-vops.git
