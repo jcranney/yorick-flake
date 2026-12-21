@@ -21,8 +21,7 @@
 	url = git@github.com:/llnl/yorick
 [submodule "VMLMB"]
 	path = VMLMB
-	url = git@github.com:/emmt/VMLMB.git
-	branch = main
+	url = https://github.com/emmt/VMLMB.git
 [submodule "yor-vops"]
 	path = yor-vops
 	url = git@github.com:/emmt/yor-vops.git
