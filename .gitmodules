@@ -1,27 +1,27 @@
 [submodule "yorick-spydr"]
 	path = yorick-spydr
-	url = git@github.com:/frigaut/yorick-spydr
+	url = https://github.com/frigaut/yorick-spydr
 [submodule "yao"]
 	path = yao
-	url = git@github.com:/frigaut/yao
+	url = https://github.com/frigaut/yao
 [submodule "yp-svipc"]
 	path = yp-svipc
-	url = git@github.com:/mdcb/yp-svipc.git
+	url = https://github.com/mdcb/yp-svipc.git
 [submodule "yorick-soy"]
 	path = yorick-soy
-	url = git@github.com:/frigaut/yorick-soy
+	url = https://github.com/frigaut/yorick-soy
 [submodule "yorick-imutil"]
 	path = yorick-imutil
-	url = git@github.com:/frigaut/yorick-imutil
+	url = https://github.com/frigaut/yorick-imutil
 [submodule "yorick-yutils"]
 	path = yorick-yutils
-	url = git@github.com:/frigaut/yorick-yutils
+	url = https://github.com/frigaut/yorick-yutils
 [submodule "yorick"]
 	path = yorick
-	url = git@github.com:/llnl/yorick
+	url = https://github.com/llnl/yorick
 [submodule "VMLMB"]
 	path = VMLMB
 	url = https://github.com/emmt/VMLMB.git
 [submodule "yor-vops"]
 	path = yor-vops
-	url = git@github.com:/emmt/yor-vops.git
+	url = https://github.com/emmt/yor-vops.git
